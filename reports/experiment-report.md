@@ -4,7 +4,7 @@ Ngày tạo: 2026-06-27
 
 ## 1. Việc đã chạy thêm
 
-Tôi đã tiếp tục các bước kế tiếp từ `reports/suggested_runs/report.md`:
+Tiếp tục các bước kế tiếp từ `reports/suggested_runs/report.md`:
 
 1. Tạo `label_map.yaml` có dấu, version `v1_clean_8class`, kèm chính sách quarantine cho `hispa` và `dead_heart`.
 2. Phân tích lại nhóm ảnh gần trùng trong `duplicate_perceptual_dhash_candidates.csv`.
@@ -53,7 +53,7 @@ Lưu ý: đây mới là review bằng hash/metadata. Các nhóm gần trùng v�
 
 ## 4. Proxy group split
 
-Vì dữ liệu hiện tại không có `field_id`, `province`, `season` hoặc `capture_session_id` thật, tôi tạo split tạm thời bằng:
+Vì dữ liệu hiện tại không có `field_id`, `province`, `season` hoặc `capture_session_id` thật, tạo split tạm thời bằng:
 
 `capture_session_id = variety + age`
 
@@ -115,7 +115,7 @@ Artifacts:
 
 3. Còn 255 dòng near-duplicate candidate.
    - Hệ quả: nếu các ảnh gần trùng lọt qua train/validation thì metric có thể bị thổi phồng.
-   - Tôi đã sinh gallery và group summary, nhưng cần người review ảnh thật.
+   - Đã sinh gallery và group summary, nhưng cần người review ảnh thật.
 
 4. Model vẫn đang chạy CPU với frozen backbone.
    - Hệ quả: kết quả hiện tại là diagnostic, chưa phải full benchmark.
@@ -176,7 +176,7 @@ Ngày tạo: 2026-06-27
 
 ## Bối cảnh
 
-Bạn đã duyệt `duplicate_review_gallery_top_groups.jpg`, vì vậy tôi tiếp tục theo hướng không dùng metadata hiện trường. Dataset hiện tại không có `province`, `season`, `field_id`, `capture_session_id` thật, nên các thí nghiệm cần metadata như EX13 không chạy được đúng nghĩa.
+Bạn đã duyệt `duplicate_review_gallery_top_groups.jpg`, vì vậy tiếp tục theo hướng không dùng metadata hiện trường. Dataset hiện tại không có `province`, `season`, `field_id`, `capture_session_id` thật, nên các thí nghiệm cần metadata như EX13 không chạy được đúng nghĩa.
 
 Phần `Data preprocessing.docx` vẫn dùng được một phần:
 
